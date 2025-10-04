@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Security Strategies - Al-Baha University</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        /* Define color palette inspired by Al-Baha University's identity */
+        :root {
+            --baha-green: #006A4E; /* A rich, royal green */
+            --baha-gold: #D4AF37;   /* A classic gold for accents */
+            --baha-dark-text: #2c3e50;
+            --baha-light-bg: #f8f9fa;
+        }
+        body {
+            font-family: 'Inter', 'Cairo', sans-serif;
+            background-color: var(--baha-light-bg);
+            color: var(--baha-dark-text);
+        }
+        .baha-header {
+            color: var(--baha-green);
+        }
+        .baha-card {
+            border-left: 4px solid var(--baha-green);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .baha-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .password-criteria li.valid {
+            color: var(--baha-green);
+        }
+        .password-criteria li.invalid {
+            color: #e74c3c;
+        }
+        .lang-ar {
+             font-family: 'Cairo', sans-serif;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <div class="container mx-auto p-4 md:p-8">
+        
+        <!-- Header Section -->
+        <header class="flex flex-col sm:flex-row justify-between items-center pb-6 border-b-2 translatable-container cursor-pointer" style="border-color: var(--baha-green);">
+            <div class="text-center sm:text-left">
+                <h1 class="text-3xl md:text-4xl font-black baha-header lang-en">🔒 Password Security Strategies</h1>
+                <h1 class="text-3xl md:text-4xl font-black baha-header lang-ar hidden">🔒 استراتيجيات أمان كلمة المرور</h1>
+                
+                <p class="text-lg text-gray-600 mt-2 lang-en">An in-depth look at methods for protecting digital accounts</p>
+                <p class="text-lg text-gray-600 mt-2 lang-ar hidden">نظرة معمقة على أساليب حماية الحسابات الرقمية</p>
+            </div>
+            <div class="mt-4 sm:mt-0 text-center sm:text-right">
+                 <!-- Text-based Logo -->
+                <div class="text-2xl font-black" style="color: var(--baha-green);">Al-Baha University</div>
+                <div class="text-sm font-semibold" style="color: var(--baha-gold);">جامعة الباحة</div>
+            </div>
+        </header>
+
+        <!-- Attribution Info -->
+        <div class="text-center bg-green-50 text-green-900 p-3 rounded-lg my-6 border border-green-200 translatable-container cursor-pointer">
+            <div class="lang-en">
+                <p><strong>Student:</strong> Mohammed Mansour Majmami</p>
+                <p><strong>Course Instructor:</strong> Prof. Dr. Mohammed Al Mashlah</p>
+            </div>
+            <div class="lang-ar hidden">
+                <p><strong>عمل الطالب:</strong> محمد منصور مجممي</p>
+                <p><strong>أستاذ المقرر:</strong> الأستاذ الدكتور محمد آل مشلح</p>
+            </div>
+        </div>
+
+        <!-- Strategies Section -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 my-10">
+
+            <!-- Card 1: User Education -->
+            <div class="bg-white p-6 rounded-lg shadow-md baha-card translatable-container cursor-pointer">
+                <h3 class="text-xl font-bold baha-header mb-2 lang-en">👨‍🏫 User Education</h3>
+                <h3 class="text-xl font-bold baha-header mb-2 lang-ar hidden">👨‍🏫 توعية المستخدم</h3>
+                <blockquote class="text-gray-700 italic border-l-2 border-gray-200 pl-4">
+                    <span class="lang-en">This strategy focuses on informing users about the importance of using passwords that are difficult to guess. It involves providing them with clear guidelines on how to create a strong and secure password.</span>
+                    <span class="lang-ar hidden">تركز هذه الاستراتيجية على توعية المستخدمين بأهمية استخدام كلمات مرور يصعب تخمينها، عبر تزويدهم بإرشادات واضحة لإنشاء كلمة مرور قوية وآمنة.</span>
+                </blockquote>
+            </div>
+            
+            <!-- Card 2: Computer-Generated Passwords -->
+            <div class="bg-white p-6 rounded-lg shadow-md baha-card translatable-container cursor-pointer">
+                <h3 class="text-xl font-bold baha-header mb-2 lang-en">⚙️ Computer-Generated Passwords</h3>
+                <h3 class="text-xl font-bold baha-header mb-2 lang-ar hidden">⚙️ كلمات مرور مولّدة</h3>
+                <blockquote class="text-gray-700 italic border-l-2 border-gray-200 pl-4">
+                    <span class="lang-en">In this approach, the system generates passwords for the user. The primary drawback mentioned is that users often find these randomly created passwords difficult to remember.</span>
+                    <span class="lang-ar hidden">في هذا النهج، يقوم النظام بإنشاء كلمات مرور للمستخدم. العيب الرئيسي هو أن المستخدمين غالباً ما يجدون صعوبة في تذكر هذه الكلمات العشوائية.</span>
+                </blockquote>
+            </div>
+
+            <!-- Card 3: Reactive Password Checking -->
+            <div class="bg-white p-6 rounded-lg shadow-md baha-card translatable-container cursor-pointer">
+                <h3 class="text-xl font-bold baha-header mb-2 lang-en">🔍 Reactive Password Checking</h3>
+                <h3 class="text-xl font-bold baha-header mb-2 lang-ar hidden">🔍 الفحص الارتجاعي</h3>
+                <blockquote class="text-gray-700 italic border-l-2 border-gray-200 pl-4">
+                    <span class="lang-en">This is a periodic security check where the system actively tries to crack its own users' passwords using a password-cracking tool. The goal is to identify and address guessable or weak passwords after they have already been set by the user.</span>
+                    <span class="lang-ar hidden">فحص أمني دوري يحاول فيه النظام بشكل نشط اختراق كلمات مرور مستخدميه لتحديد ومعالجة كلمات المرور الضعيفة بعد أن تم تعيينها بالفعل.</span>
+                </blockquote>
+            </div>
+
+            <!-- Card 4: Complex Password Policy -->
+            <div class="bg-white p-6 rounded-lg shadow-md baha-card translatable-container cursor-pointer">
+                <h3 class="text-xl font-bold baha-header mb-2 lang-en">✅ Complex Password Policy</h3>
+                <h3 class="text-xl font-bold baha-header mb-2 lang-ar hidden">✅ سياسة كلمة المرور المعقدة</h3>
+                <blockquote class="text-gray-700 italic border-l-2 border-gray-200 pl-4">
+                    <span class="lang-en">This strategy allows a user to choose their own password, but the system verifies it against a set of rules to determine if it's acceptable. If the password doesn't meet the criteria, it's rejected, forcing the user to choose a stronger one.</span>
+                    <span class="lang-ar hidden">يختار المستخدم كلمة مروره الخاصة، ولكن النظام يتحقق منها وفقًا لمجموعة من القواعد. إذا لم تفِ بالمعايير، يتم رفضها، مما يجبر المستخدم على اختيار كلمة أقوى.</span>
+                </blockquote>
+            </div>
+        </div>
+        
+        <!-- Deep Dive Section: Proactive Checker -->
+        <div class="bg-white p-8 rounded-lg shadow-lg mt-10 border-t-4 translatable-container cursor-pointer" style="border-color: var(--baha-gold);">
+            <h2 class="text-2xl md:text-3xl font-extrabold baha-header mb-6 text-center lang-en">How can the proactive password checker approach improve password security?</h2>
+            <h2 class="text-2xl md:text-3xl font-extrabold baha-header mb-6 text-center lang-ar hidden">كيف يُحسّن نهج التحقق الاستباقي أمان كلمات المرور؟</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <!-- Explanation Text -->
+                <div>
+                    <div class="lang-en">
+                        <p class="mb-4 text-lg">The <strong>proactive password checker</strong> approach (also known as a Complex Password Policy) is highly effective because it prevents weak passwords from being created in the first place. Here’s how it achieves that:</p>
+                        <ul class="space-y-4">
+                            <li class="flex items-start"><span class="text-2xl mr-3">🛡️</span><div><strong class="font-bold block">First Line of Defense:</strong> It rejects a weak password immediately upon creation, preventing any temporary security vulnerabilities.</div></li>
+                            <li class="flex items-start"><span class="text-2xl mr-3">📜</span><div><strong class="font-bold block">Enforcing Best Practices:</strong> It forces the user to follow security guidelines (length, character variety), ensuring a baseline level of strength for every password.</div></li>
+                            <li class="flex items-start"><span class="text-2xl mr-3">⚖️</span><div><strong class="font-bold block">Perfect Balance:</strong> It allows the user to choose a memorable password while ensuring it's strong enough, balancing security with usability.</div></li>
+                        </ul>
+                    </div>
+                    <div class="lang-ar hidden">
+                        <p class="mb-4 text-lg">يُعد نهج **التحقق الاستباقي لكلمة المرور** من أكثر الأساليب فعالية لأنه يمنع إنشاء كلمات المرور الضعيفة من الأساس. إليك كيف يُحقق ذلك:</p>
+                        <ul class="space-y-4">
+                            <li class="flex items-start"><span class="text-2xl ml-3">🛡️</span><div><strong class="font-bold block">خط الدفاع الأول:</strong> يرفض كلمة المرور الضعيفة فوراً عند إنشائها، مما يمنع وجود أي ثغرات أمنية مؤقتة.</div></li>
+                            <li class="flex items-start"><span class="text-2xl ml-3">📜</span><div><strong class="font-bold block">فرض أفضل الممارسات:</strong> يجبر المستخدم على اتباع إرشادات الأمان (الطول، تنوع الأحرف)، مما يضمن مستوى أساسي من القوة لكل كلمة مرور.</div></li>
+                            <li class="flex items-start"><span class="text-2xl ml-3">⚖️</span><div><strong class="font-bold block">توازن مثالي:</strong> يسمح للمستخدم باختيار كلمة مرور يتذكرها، مع ضمان أنها قوية بما يكفي، محققاً توازناً بين الأمان وسهولة الاستخدام.</div></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Interactive Password Checker -->
+                <div class="bg-gray-50 p-6 rounded-lg border">
+                    <h4 class="font-bold text-lg mb-3 text-center lang-en">Try the Proactive Password Checker</h4>
+                    <h4 class="font-bold text-lg mb-3 text-center lang-ar hidden">جرّب مدقق كلمة المرور الاستباقي</h4>
+                    <input type="password" id="passwordInput" class="w-full p-2 border rounded-md text-left ltr" placeholder="Type a password here...">
+                    <ul id="passwordCriteria" class="mt-4 space-y-2 text-sm password-criteria">
+                        <li id="length" class="invalid">
+                            <span class="lang-en"><span>✗</span> At least 8 characters</span>
+                            <span class="lang-ar hidden"><span>✗</span> 8 أحرف على الأقل</span>
+                        </li>
+                        <li id="lowercase" class="invalid">
+                            <span class="lang-en"><span>✗</span> At least one lowercase letter</span>
+                            <span class="lang-ar hidden"><span>✗</span> حرف صغير واحد على الأقل</span>
+                        </li>
+                        <li id="uppercase" class="invalid">
+                            <span class="lang-en"><span>✗</span> At least one uppercase letter</span>
+                            <span class="lang-ar hidden"><span>✗</span> حرف كبير واحد على الأقل</span>
+                        </li>
+                        <li id="number" class="invalid">
+                            <span class="lang-en"><span>✗</span> At least one number</span>
+                             <span class="lang-ar hidden"><span>✗</span> رقم واحد على الأقل</span>
+                        </li>
+                        <li id="symbol" class="invalid">
+                            <span class="lang-en"><span>✗</span> At least one symbol (!@#)</span>
+                            <span class="lang-ar hidden"><span>✗</span> رمز واحد على الأقل (!@#)</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="text-center text-gray-500 mt-10 pt-6 border-t translatable-container cursor-pointer">
+            <p class="lang-en">&copy; 2025 Al-Baha University | College of Computer Science and IT</p>
+            <p class="lang-ar hidden">&copy; 2025 جامعة الباحة | كلية الحاسبات وتقنية المعلومات</p>
+        </footer>
+
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // --- Interactive Password Checker ---
+            const passwordInput = document.getElementById('passwordInput');
+            const criteria = {
+                length: document.getElementById('length'),
+                lowercase: document.getElementById('lowercase'),
+                uppercase: document.getElementById('uppercase'),
+                number: document.getElementById('number'),
+                symbol: document.getElementById('symbol'),
+            };
+            const checks = {
+                length: p => p.length >= 8,
+                lowercase: p => /[a-z]/.test(p),
+                uppercase: p => /[A-Z]/.test(p),
+                number: p => /[0-9]/.test(p),
+                symbol: p => /[!@#$%^&*()]/.test(p),
+            };
+
+            passwordInput.addEventListener('input', () => {
+                const password = passwordInput.value;
+                for (const key in checks) {
+                    const el = criteria[key];
+                    const isValid = checks[key](password);
+                    if (isValid) {
+                        el.classList.remove('invalid');
+                        el.classList.add('valid');
+                        el.querySelectorAll('span > span').forEach(s => s.textContent = '✓');
+                    } else {
+                        el.classList.remove('valid');
+                        el.classList.add('invalid');
+                        el.querySelectorAll('span > span').forEach(s => s.textContent = '✗');
+                    }
+                }
+            });
+            
+            // --- Language Toggler ---
+            const translatableContainers = document.querySelectorAll('.translatable-container');
+            translatableContainers.forEach(container => {
+                container.dataset.lang = 'en'; // Initial state
+                container.addEventListener('click', (e) => {
+                    // Prevent translation when interacting with the password input field
+                    if (e.target.closest('input')) return;
+
+                    const currentLang = container.dataset.lang;
+                    const targetLang = currentLang === 'en' ? 'ar' : 'en';
+
+                    container.querySelectorAll(`.lang-${currentLang}`).forEach(el => el.classList.add('hidden'));
+                    container.querySelectorAll(`.lang-${targetLang}`).forEach(el => el.classList.remove('hidden'));
+                    
+                    container.dir = targetLang === 'ar' ? 'rtl' : 'ltr';
+                    container.dataset.lang = targetLang;
+                    
+                    // Special handling for blockquote borders inside the container
+                    container.querySelectorAll('blockquote').forEach(bq => {
+                        if (targetLang === 'ar') {
+                            bq.classList.remove('border-l-2', 'pl-4');
+                            bq.classList.add('border-r-2', 'pr-4');
+                        } else {
+                            bq.classList.remove('border-r-2', 'pr-4');
+                            bq.classList.add('border-l-2', 'pl-4');
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
+
